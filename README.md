@@ -21,6 +21,7 @@ In your copy: **Runtime → Run all**, check that the outputs appear, then **Fil
 | `CIS1400_Capstone.ipynb` | The capstone notebook |
 | `data/gapminder.csv` | Life expectancy, population and GDP per capita for 142 countries, 1952–2007 |
 | `data/penguins.csv` | Measurements of 344 penguins from the Palmer Archipelago, Antarctica, 2007–2009 |
+| `data/colab_gemini_button.png` | Screenshot showing where the Gemini button is in Colab, used in the notebook's instructions |
 
 The notebook loads both data files from this repository, so you don't need to download them.
 
